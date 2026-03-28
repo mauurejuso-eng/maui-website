@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Maui Sticky Note</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="sticky-note">
+    <h1>Hello!</h1>
+
+ <h1>I'm Maui</h1>
+<h1>The Learner</h1>
+    <p>Welcome to my Channel</p>
+  </div>
+</body>
+</html>
+
+<!-- CSS directly inside HTML -->
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #6a0dad, #b57edc);
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+    }
+
+    .sticky-note {
+      width: 80%;
+      max-width: 700px;
+      min-height: 500px;
+      background: #fff8b3;
+      padding: 40px;
+      box-shadow: 10px 10px 25px rgba(0,0,0,0.3);
+      transform: rotate(-2deg);
+      border: 2px solid #f0e68c;
+      text-align: center;
+      opacity: 0;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    .sticky-note h1 {
+      margin: 10px 0;
+      font-size: 2.5em;
+      color: #333;
+    }
+
+    .sticky-note p {
+      font-size: 1.3em;
+      color: #555;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: rotate(-2deg) scale(0.95); }
+      to { opacity: 1; transform: rotate(-2deg) scale(1); }
+    }
+  </style>
+</body>
